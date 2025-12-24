@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lina/Lina.vcxproj" Id="4e1b9472-37c8-42f8-8005-9a3f8361bbab" />
+</Solution>
